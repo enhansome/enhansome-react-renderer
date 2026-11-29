@@ -16,10 +16,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-11-26T17:11:03Z",
-            "open_issues": 1619,
+            "open_issues": 1646,
             "owner": "react",
             "repo": "react",
-            "stars": 252835,
+            "stars": 252931,
             "topics": [
               "declarative",
               "frontend",
@@ -68,7 +68,7 @@
             "open_issues": 114,
             "owner": "wcandillon",
             "repo": "react-native-skia",
-            "stars": 8794,
+            "stars": 8796,
             "topics": [
               "react",
               "react-native",
@@ -93,7 +93,7 @@
             "open_issues": 292,
             "owner": "facebookarchive",
             "repo": "react-360",
-            "stars": 8688,
+            "stars": 8687,
             "topics": []
           },
           "first_seen": "2026-08-28T17:41:46.449Z"
@@ -370,10 +370,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-10-21T15:24:39Z",
-            "open_issues": 29,
+            "open_issues": 31,
             "owner": "pmndrs",
             "repo": "react-three-fiber",
-            "stars": 33990,
+            "stars": 34020,
             "topics": [
               "3d",
               "animation",
@@ -466,7 +466,7 @@
             "open_issues": 89,
             "owner": "kusti8",
             "repo": "proton-native",
-            "stars": 10866,
+            "stars": 10865,
             "topics": [
               "cross-platform",
               "desktop",
@@ -584,11 +584,11 @@
             "id": 29028775,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-28T06:30:35Z",
-            "open_issues": 1485,
+            "last_commit": "2026-11-29T13:18:33Z",
+            "open_issues": 1503,
             "owner": "react",
             "repo": "react-native",
-            "stars": 127018,
+            "stars": 127027,
             "topics": [
               "android",
               "app-framework",
@@ -939,7 +939,7 @@
             "open_issues": 35,
             "owner": "resend",
             "repo": "react-email",
-            "stars": 20014,
+            "stars": 20018,
             "topics": [
               "email",
               "hacktoberfest"
@@ -1007,11 +1007,11 @@
             "id": 71293321,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T13:06:17Z",
-            "open_issues": 266,
+            "last_commit": "2026-11-28T15:55:36Z",
+            "open_issues": 267,
             "owner": "diegomura",
             "repo": "react-pdf",
-            "stars": 16865,
+            "stars": 16866,
             "topics": [
               "flexbox",
               "pdf",
@@ -1134,7 +1134,7 @@
             "open_issues": 36,
             "owner": "airbnb",
             "repo": "react-sketchapp",
-            "stars": 14850,
+            "stars": 14851,
             "topics": [
               "react",
               "react-renderer",
@@ -1300,7 +1300,7 @@
             "open_issues": 37,
             "owner": "urban-bot",
             "repo": "urban-bot",
-            "stars": 568,
+            "stars": 569,
             "topics": [
               "bot",
               "bot-framework",
@@ -1365,10 +1365,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-11-26T17:11:03Z",
-            "open_issues": 1619,
+            "open_issues": 1646,
             "owner": "react",
             "repo": "react",
-            "stars": 252835,
+            "stars": 252931,
             "topics": [
               "declarative",
               "frontend",
@@ -1393,10 +1393,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-11-26T17:11:03Z",
-            "open_issues": 1619,
+            "open_issues": 1646,
             "owner": "react",
             "repo": "react",
-            "stars": 252835,
+            "stars": 252931,
             "topics": [
               "declarative",
               "frontend",
@@ -1420,8 +1420,8 @@
             "id": 994110247,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T08:52:55Z",
-            "open_issues": 32,
+            "last_commit": "2026-11-29T08:12:02Z",
+            "open_issues": 41,
             "owner": "kane50613",
             "repo": "takumi",
             "stars": 3228,
@@ -1712,7 +1712,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T14:29:28.771Z",
+    "last_updated": "2026-11-29T14:31:15.670Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome list of React Renderer",
